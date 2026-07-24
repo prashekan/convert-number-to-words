@@ -26,24 +26,35 @@ def get_sub100_phrase(num, lang_config, script_name):
     if num == 0:
         return ""
     if num < 10:
+        # Special case: 'eins' becomes 'ein' when combined inside larger phrases (like einhundert)
+        if num == 1 and script_name == "german":
+            return "ein"
         return lang_config["digits"][num]
         
     num_str = str(num)
     if num_str in lang_config["compounds"]:
         return lang_config["compounds"][num_str]
         
-    if script_name in ["english", "english-india", "english-us", "english-uk", "japanese"]:
-        tens = str((num // 10) * 10)
-        ones = num % 10
-        ones_word = lang_config["digits"][ones]
-        tens_word = lang_config["compounds"][tens]
+    tens = str((num // 10) * 10)
+    ones = num % 10
+    ones_word = lang_config["digits"][ones]
+    tens_word = lang_config["compounds"][tens]
+    
+    if script_name == "german":
+        # GERMAN REVERSAL: ones + "und" + tens as a single merged string
+        # e.g., 25 -> fünf + und + zwanzig = fünfundzwanzig
+        # 'eins' becomes 'ein' here too (e.g., einundzwanzig)
+        if ones == 1:
+            ones_word = "ein"
+        return f"{ones_word}und{tens_word}"
         
-        # Japanese combines with hyphens or spaces uniformly
-        join_char = "-" if script_name != "japanese" else " "
-        return f"{tens_word}{join_char}{ones_word}" if ones > 0 else tens_word
+    if script_name == "arabic":
+        return f"{ones_word} و{tens_word}" if ones > 0 else tens_word
+        
+    if script_name in ["english", "english-india", "english-us", "english-uk"]:
+        return f"{tens_word}-{ones_word}" if ones > 0 else tens_word
         
     return ""
-
 def convert_japanese_block(num, lang_config, script_name):
     """Specialized internal processor to handle Japanese 4-digit sub-blocks (under 10,000)."""
     if num == 0:
@@ -174,5 +185,14 @@ def convert_number_to_words(number_str, script_name):
 
     chunks.sort(key=lambda x: x[0], reverse=True)
     return " ".join([text for _, text in chunks]).strip()
-
+    
+if __name__ == "__main__":
+    if len(sys.argv) < 3:
+        print("Usage: python NIW_functions.py <Integer_Number> <Script_Name>")
+        sys.exit(1)
+        
+    input_number = sys.argv[1]
+    input_script = sys.argv[2]
+    
+    print(convert_number_to_words(input_number, input_script))
 g_exportedScripts = (convert_number_to_words,)

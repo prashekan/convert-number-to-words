@@ -1,6 +1,6 @@
 {
   "language_name": "Replace_With_Language_Name",
-  "system": "indian", # / "Western" Please Choose
+  "system": "indian", 
   "zero": "Zero_Word",
   "digits": ["", "1_Word", "2_Word", "3_Word", "4_Word", "5_Word", "6_Word", "7_Word", "8_Word", "9_Word"],
   "compounds": {

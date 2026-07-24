@@ -1,0 +1,23 @@
+{
+  "language_name": "German (Deutsch)",
+  "system": "western",
+  "zero": "null",
+  "digits": ["", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun"],
+  "compounds": {
+    "10": "zehn", "11": "elf", "12": "zwölf", "13": "dreizehn", "14": "vierzehn", "15": "fünfzehn", "16": "sechzehn", "17": "siebzehn", "18": "achtzehn", "19": "neunzehn",
+    "20": "zwanzig", "30": "dreißig", "40": "vierzig", "50": "fünfzig", "60": "sechzig", "70": "siebzig", "80": "achtzig", "90": "neunzig"
+  },
+  "qualifiers": {
+    "2": "hundert",
+    "3": "tausend",
+    "6": "Million",
+    "9": "Milliarde",
+    "12": "Billion",
+    "15": "Billiarde",
+    "17": "Trillion"
+  },
+  "errors": {
+    "invalid_integer": "Fehler: Bitte geben Sie eine gültige positive ganze Zahl ein.",
+    "exceeds_limit": "Fehler: Die Zahl überschreitet das Limit von 18 Ziffern."
+  }
+}
