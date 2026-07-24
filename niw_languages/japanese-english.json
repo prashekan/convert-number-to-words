@@ -1,0 +1,22 @@
+{
+  "language_name": "Japanese (Romaji)",
+  "system": "japanese-quad",
+  "zero": "Zero / Rei",
+  "digits": ["", "Ichi", "Ni", "San", "Yon", "Go", "Roku", "Nana", "Hachi", "Kyuu"],
+  "compounds": {
+    "10": "Juu", "11": "Juu-Ichi", "12": "Juu-Ni", "13": "Juu-San", "14": "Juu-Yon", "15": "Juu-Go", "16": "Juu-Roku", "17": "Juu-Nana", "18": "Juu-Hachi", "19": "Juu-Kyuu",
+    "20": "Ni-Juu", "30": "San-Juu", "40": "Yon-Juu", "50": "Go-Juu", "60": "Roku-Juu", "70": "Nana-Juu", "80": "Hachi-Juu", "90": "Kyuu-Juu"
+  },
+  "qualifiers": {
+    "2": "Hyaku",
+    "3": "Sen",
+    "4": "Man",
+    "8": "Oku",
+    "12": "Chou",
+    "16": "Kei"
+  },
+  "errors": {
+    "invalid_integer": "エラー: 有効な正의 整数の値を入力してください。",
+    "exceeds_limit": "エラー: 入力された数値は最大18桁の制限を超えています。"
+  }
+}

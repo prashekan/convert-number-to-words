@@ -1,0 +1,32 @@
+{
+  "language_name": "Replace_With_Language_Name",
+  "system": "indian", # / "Western" Please Choose
+  "zero": "Zero_Word",
+  "digits": ["", "1_Word", "2_Word", "3_Word", "4_Word", "5_Word", "6_Word", "7_Word", "8_Word", "9_Word"],
+  "compounds": {
+    "10": "10_Word", "11": "11_Word", "12": "12_Word", "13": "13_Word", "14": "14_Word", "15": "15_Word", "16": "16_Word", "17": "17_Word", "18": "18_Word", "19": "19_Word",
+    "20": "20_Word", "21": "21_Word", "22": "22_Word", "23": "23_Word", "24": "24_Word", "25": "25_Word", "26": "26_Word", "27": "27_Word", "28": "28_Word", "29": "29_Word",
+    "30": "30_Word", "31": "31_Word", "32": "32_Word", "33": "33_Word", "34": "34_Word", "35": "35_Word", "36": "36_Word", "37": "37_Word", "38": "38_Word", "39": "39_Word",
+    "40": "40_Word", "41": "41_Word", "42": "42_Word", "43": "43_Word", "44": "44_Word", "45": "45_Word", "46": "46_Word", "47": "47_Word", "48": "48_Word", "49": "49_Word",
+    "50": "50_Word", "51": "51_Word", "52": "52_Word", "53": "53_Word", "54": "54_Word", "55": "55_Word", "56": "56_Word", "57": "57_Word", "58": "58_Word", "59": "59_Word",
+    "60": "60_Word", "61": "61_Word", "62": "62_Word", "63": "63_Word", "64": "64_Word", "65": "65_Word", "66": "66_Word", "67": "67_Word", "68": "68_Word", "69": "69_Word",
+    "70": "70_Word", "71": "71_Word", "72": "72_Word", "73": "73_Word", "74": "74_Word", "75": "75_Word", "76": "76_Word", "77": "77_Word", "78": "78_Word", "79": "79_Word",
+    "80": "80_Word", "81": "81_Word", "82": "82_Word", "83": "83_Word", "84": "84_Word", "85": "85_Word", "86": "86_Word", "87": "87_Word", "88": "88_Word", "89": "89_Word",
+    "90": "90_Word", "91": "91_Word", "92": "92_Word", "93": "93_Word", "94": "94_Word", "95": "95_Word", "96": "96_Word", "97": "97_Word", "98": "98_Word", "99": "99_Word"
+  },
+  "qualifiers": {
+    "2": "10^2_Word",
+    "3": "10^3_Word",
+    "5": "10^5_Word",
+    "7": "10^7_Word",
+    "9": "10^9_Word",
+    "11": "10^11_Word",
+    "13": "10^13_Word",
+    "15": "10^15_Word",
+    "17": "10^17_Word"
+  },
+  "errors": {
+    "invalid_integer": "Custom_Invalid_Integer_Error_String",
+    "exceeds_limit": "Custom_Exceeds_18_Digits_Limit_String"
+  }
+}

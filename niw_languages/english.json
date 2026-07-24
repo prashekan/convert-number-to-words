@@ -1,0 +1,26 @@
+{
+  "language_name": "English (India)",
+  "system": "indian",
+  "zero": "Zero",
+  "digits": ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"],
+  "compounds": {
+    "10": "Ten", "11": "Eleven", "12": "Twelve", "13": "Thirteen", "14": "Fourteen", "15": "Fifteen", 
+    "16": "Sixteen", "17": "Seventeen", "18": "Eighteen", "19": "Nineteen", "20": "Twenty", 
+    "30": "Thirty", "40": "Forty", "50": "Fifty", "60": "Sixty", "70": "Seventy", "80": "Eighty", "90": "Ninety"
+  },
+  "qualifiers": {
+    "2": "Hundred",
+    "3": "Thousand",
+    "5": "Lakh",
+    "7": "Crore",
+    "9": "Abja",
+    "11": "Nikharva",
+    "13": "Shankha",
+    "15": "Antya",
+    "17": "Parardha"
+  },
+  "errors": {
+    "invalid_integer": "Error: Please enter a valid positive integer.",
+    "exceeds_limit": "Error: Exceeds maximum 18-digit constraint limit (10^17 Parardha)."
+  }
+}
